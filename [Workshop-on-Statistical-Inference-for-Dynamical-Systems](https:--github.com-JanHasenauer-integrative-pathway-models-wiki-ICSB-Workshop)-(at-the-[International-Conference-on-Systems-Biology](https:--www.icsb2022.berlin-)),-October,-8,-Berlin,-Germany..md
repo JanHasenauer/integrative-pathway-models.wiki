@@ -1,4 +1,3 @@
-[Workshop on Statistical Inference for Dynamical Systems](https://github.com/JanHasenauer/integrative-pathway-models/wiki/ICSB-Workshop) (at the [International Conference on Systems Biology](https://www.icsb2022.berlin/)), October, 8, Berlin, Germany.
 
 ### Description
 Mathematical models are essential tools in systems biology and systems medicine. They contribute to an understanding of structure and dynamics of cellular and tissue dynamics far beyond their isolated parts, as well as to the prevention, diagnosis and therapy of diseases. Yet, model topology as well as model parameters are often unknown and need to be inferred from experimental data.
