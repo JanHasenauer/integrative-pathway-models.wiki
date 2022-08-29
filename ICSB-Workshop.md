@@ -17,7 +17,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 			<tbody>
 				<tr>
 					<td>
-						<div> 14.00 - 14.15 </div>
+						<strong> 14.00 - 14.15 </strong>
 					</td>
 					<td>
 						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
@@ -25,10 +25,34 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<div> 14.00 - 14.15 </div>
+						<strong> 14.15 - 15.30 </strong>
 					</td>
 					<td>
-						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
+						<strong> Parameter estimation </strong>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						14.15 - 14.45
+					</td>
+					<td>
+						Maximum likelihood estimation and profile likelihoods (Jens Timmer)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						14.45 - 15.15
+					</td>
+					<td>
+						Maximum a posteriori estimation and Markov chain Monte Carlo sampling (Jan Hasenauer)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						15.15 - 15.30
+					</td>
+					<td>
+						Standardization using Parameter Estimation table (PEtab) format (Daniel Weindl)
 					</td>
 				</tr>
 			</tbody>
