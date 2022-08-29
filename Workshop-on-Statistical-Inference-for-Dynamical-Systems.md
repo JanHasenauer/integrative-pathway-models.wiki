@@ -1,5 +1,4 @@
 
-### Description
 Mathematical models are essential tools in systems biology and systems medicine. They contribute to an understanding of structure and dynamics of cellular and tissue dynamics far beyond their isolated parts, as well as to the prevention, diagnosis and therapy of diseases. Yet, model topology as well as model parameters are often unknown and need to be inferred from experimental data.
 
 Over the last years, there was substantial progress in the development of standardized model selection and parameter estimation pipelines. Furthermore, optimization and sampling methods have been improved, and novel concepts introduced (e.g., at the interface of mechanistic modelling and machine learning).
@@ -8,7 +7,7 @@ In this workshop, the state-of-the-art in the field of model selection and param
 
 The workshop is intended for persons interested in parameter estimation and models selection. It will feature introductory level presentations by experts in the field of systems and computational biology. Furthermore, it will provide time and space to work on statistical inference problems together with tool developers.
 
-### Preliminary schedule
+## Preliminary schedule
 <!DOCTYPE html>
 <html>
 	<body>
@@ -131,10 +130,10 @@ The workshop is intended for persons interested in parameter estimation and mode
 	</body>
 </html>
 
-### Organizers
+## Organizers
 [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) (jan.hasenauer@uni-bonn.de) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html) (daniel.weindl@helmholtz-muenchen.de)
 
-### Lecturers
+## Lecturers
 * [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
 * [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg, Germany
@@ -142,17 +141,17 @@ The workshop is intended for persons interested in parameter estimation and mode
 * [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg, Germany
 * [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich - German Research Center for Environmental Health, Germany
 
-### Location
+## Location
 Humboldt-Universität zu Berlin <br/>
 Invalidenstraße 20 <br/>
 10115 Berlin <br/>
 Room: Mittelbau, kleiner Seminarraum
 
-### Time
+## Time
 Friday, October 7, 2022 <br/>
 2 - 5:30 pm
 
-### Registration
+## Registration
 
-### Requirements
+## Requirements
 Background in mathematical modelling of biological processes.
