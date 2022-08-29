@@ -18,20 +18,13 @@ The workshop is intended for persons interested in parameter estimation and mode
 				<col style="width: 300px" />
 				<col style="width: 160px" />
 			</colgroup>
-			<thead>
-				<tr>
-					<th colspan="2">
-						<em> Fresh fruit </em>
-					</th>
-				</tr>
-			</thead>
 			<tbody>
 				<tr>
 					<td>
 						<div> 14.00 - 14.15 </div>
 					</td>
 					<td>
-						**Welcome and brief introduction** (Jan Hasenauer)
+						<em> Welcome and brief introduction </em> (Jan Hasenauer)
 					</td>
 				</tr>
 			</tbody>
