@@ -33,7 +33,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						
+						1
 					</td>
 					<td>
 						<strong> Maximum likelihood estimation and profile likelihoods </strong> (Jens Timmer, 30 min)
@@ -41,7 +41,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						
+						1
 					</td>
 					<td>
 						<strong> Maximum a posteriori estimation and Markov chain Monte Carlo sampling </strong> (Jan Hasenauer, 30 min)
@@ -49,7 +49,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						
+						1
 					</td>
 					<td>
 						<strong> Standardization using Parameter Estimation table (PEtab) format </strong> (Daniel Weindl, 15 min)
@@ -73,7 +73,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						
+						1
 					</td>
 					<td>
 						Model selection criteria and algorithms (Clemens Kreutz, 30 min)
@@ -81,7 +81,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						
+						1
 					</td>
 					<td>
 						Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
