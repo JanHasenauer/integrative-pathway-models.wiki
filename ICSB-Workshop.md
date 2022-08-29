@@ -23,6 +23,14 @@ The workshop is intended for persons interested in parameter estimation and mode
 						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
 					</td>
 				</tr>
+				<tr>
+					<td>
+						<div> 14.00 - 14.15 </div>
+					</td>
+					<td>
+						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
+					</td>
+				</tr>
 			</tbody>
 		</table>
 	</body>
