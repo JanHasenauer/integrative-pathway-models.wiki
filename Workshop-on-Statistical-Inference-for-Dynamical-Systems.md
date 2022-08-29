@@ -130,18 +130,25 @@ The workshop is intended for persons interested in parameter estimation and mode
 	</body>
 </html>
 
+### Organizers
+[Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html)
+
 ### Lecturers
+* [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
+* [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg, Germany
 * [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
 * [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg, Germany
-* [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg, Germany
 * [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich - German Research Center for Environmental Health, Germany
-* [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
 
 ### Location
+
 Humboldt-Universität zu Berlin
+
 Invalidenstraße 20
+
 10115 Berlin
+
 Room: Mittelbau, kleiner Seminarraum
 
 ### Time
