@@ -20,4 +20,4 @@ The aim of INCOME is to promote collaboration and exchange between research grou
 * [1st INCOME Conference](https://www.integrative-pathway-models.de/meetings/former-meetings/income2018-conference-and-hackathon/index.html), October 15-17, 2018, Bernried, Lake Starnberg, Germany.
 
 ## Funding
-INCOME acknowledges funding by the erman Federal Ministry of Education and Research (BMBF) within the e:Med program.
+INCOME acknowledges funding by the German Federal Ministry of Education and Research (BMBF) within the e:Med program.
