@@ -25,7 +25,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						14.15 - 15.30
+						<strong> 14.15 - 15.30 </strong>
 					</td>
 					<td>
 						<strong> Parameter estimation </strong>
@@ -54,15 +54,15 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						15.30 - 16.00
+						<em> 15.30 - 16.00 </em>
 					</td>
 					<td>
-						Break
+						<em> Break </em>
 					</td>
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.00 - 16.45 </strong>
+						<strong> 16.00 - 16.40 </strong>
 					</td>
 					<td>
 						<strong> Model selection </strong>
@@ -79,7 +79,51 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
+						Standardization of model selection using PEtab-select format (Dilan Pathirana, 10 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<strong> 16.40 - 17.20 </strong>
+					</td>
+					<td>
+						<strong> Software tools </strong>
+					</td>
+				</tr>
+				<tr>
+					<td>
+					</td>
+					<td>
+						Copasi (Frank Bergmann, 10 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+					</td>
+					<td>
+						Data2Dynamics (Clemens Kreutz, 10 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+					</td>
+					<td>
+						Dmod (tba, 10 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+					</td>
+					<td>
+						AMICI/pyPESTO (Daniel Weindl, 10 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<strong> 17.20 - 17.30 </strong>
+					</td>
+					<td>
+						<strong> Closing remarks </strong> (all, 10 min)
 					</td>
 				</tr>
 			</tbody>
@@ -87,25 +131,9 @@ The workshop is intended for persons interested in parameter estimation and mode
 	</body>
 </html>
 
-> * **Welcome and brief introduction** (Jan Hasenauer, 15 min)
-> * **Parameter estimation** (75 min)
->> * Maximum likelihood estimation and profile likelihoods (Clemens Kreutz or Jens Timmer, 30 min)
->> * Maximum a posteriori estimation and Markov chain Monte Carlo sampling (Jan Hasenauer, 30 min)
->> * Standardization using Parameter Estimation table (PEtab) format (Daniel Weindl, 15 min)
-> * _Break (30 min)_
-> * **Model selection** (45 min)
->> * Model selection criteria and algorithms (Jens Timmer, Clemens Kreutz or Jan Hasenauer, 30 min)
->> * Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
-> * **Toolboxes** (50 min)
->> * Data2Dynamics (Clemens Kreutz, 15 min)
->> * Dmod (tba, 15 min)
->> * Copasi (Frank Bergmann, 15 min)
->> * AMICI/pyPESTO (Daniel Weindl, 15 min)
-> * _Break_ (30 min)
-> * **FAQ and closing remarks** (all, 90 min)
-
 ### Lecturers
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
+* [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
 * [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg, Germany
 * [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg, Germany
 * [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich - German Research Center for Environmental Health, Germany
