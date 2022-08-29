@@ -12,9 +12,6 @@ The workshop is intended for persons interested in parameter estimation and mode
 ### Preliminary schedule
 <!DOCTYPE html>
 <html>
-	<head>
-		<title> Fresh Fruits </title>
-	</head>
 	<body>
 		<table >
 			<colgroup>
@@ -31,10 +28,10 @@ The workshop is intended for persons interested in parameter estimation and mode
 			<tbody>
 				<tr>
 					<td>
-						<div> It has long been known that a diet that includes at least a few servings of fresh fruit every day will help keep healty, fit and trim. </div>
+						<div> 14.00 - 14.15 </div>
 					</td>
 					<td>
-						<img src="Fruits.jpg" width="160" height="100" />
+						**Welcome and brief introduction** (Jan Hasenauer)
 					</td>
 				</tr>
 			</tbody>
