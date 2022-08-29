@@ -14,17 +14,13 @@ The workshop is intended for persons interested in parameter estimation and mode
 <html>
 	<body>
 		<table >
-			<colgroup>
-				<col style="width: 300px" />
-				<col style="width: 160px" />
-			</colgroup>
 			<tbody>
 				<tr>
 					<td>
 						<div> 14.00 - 14.15 </div>
 					</td>
 					<td>
-						<em> Welcome and brief introduction </em> (Jan Hasenauer)
+						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
 					</td>
 				</tr>
 			</tbody>
