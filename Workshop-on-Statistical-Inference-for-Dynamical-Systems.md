@@ -153,5 +153,7 @@ Friday, October 7, 2022 <br/>
 
 ## Registration
 
+[Registration link](https://docs.google.com/forms/d/e/1FAIpQLSehQKfzDpOq_pvCgroSInoDOha60b-_xAY-6FMWCXiM4XM43Q/viewform?usp=sf_link)
+
 ## Requirements
 Background in mathematical modelling of biological processes.
