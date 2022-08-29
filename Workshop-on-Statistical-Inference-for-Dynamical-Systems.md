@@ -71,7 +71,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Standardisation for parameter estimation (Daniel Weindl, 15 min) and model selection (Dilan Pathirana, 15 min)
+						Standardisation for parameter estimation (Daniel Weindl, 15 min) <br/> and model selection (Dilan Pathirana, 15 min)
 					</td>
 				</tr>
 				<tr>
