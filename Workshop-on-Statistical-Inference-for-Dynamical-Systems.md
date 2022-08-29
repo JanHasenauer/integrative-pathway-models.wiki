@@ -132,7 +132,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 </html>
 
 ### Organizers
-[Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html)
+[Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) (jan.hasenauer@uni-bonn.de) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html) (daniel.weindl@helmholtz-muenchen.de)
 
 ### Lecturers
 * [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
