@@ -41,7 +41,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Maximum a posteriori estimation and Markov chain Monte Carlo sampling (Jan Hasenauer, 30 min)
+						Maximum a posteriori estimation and sampling (Jan Hasenauer, 30 min)
 					</td>
 				</tr>
 				<tr>
