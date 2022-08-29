@@ -10,22 +10,22 @@ In this workshop, the state-of-the-art in the field of model selection and param
 The workshop is intended for persons interested in parameter estimation and models selection. It will feature introductory level presentations by experts in the field of systems and computational biology. Furthermore, it will provide time and space to work on statistical inference problems together with tool developers.
 
 ### Preliminary schedule
-* **Welcome and brief introduction** (Jan Hasenauer, 15 min)
-* **Parameter estimation** (75 min)
-> * Maximum likelihood estimation and profile likelihoods (Clemens Kreutz or Jens Timmer, 30 min)
-> * Maximum a posteriori estimation and Markov chain Monte Carlo sampling (Jan Hasenauer, 30 min)
-> * Standardization using Parameter Estimation table (PEtab) format (Daniel Weindl, 15 min)
-* _Break (30 min)_
-* **Model selection** (45 min)
-> * Model selection criteria and algorithms (Jens Timmer, Clemens Kreutz or Jan Hasenauer, 30 min)
-> * Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
-* **Toolboxes** (50 min)
-> * Data2Dynamics (Clemens Kreutz, 15 min)
-> * Dmod (tba, 15 min)
-> * Copasi (Frank Bergmann, 15 min)
-> * AMICI/pyPESTO (Daniel Weindl, 15 min)
-* _Break_ (30 min)
-* **FAQ and closing remarks** (all, 90 min)
+> * **Welcome and brief introduction** (Jan Hasenauer, 15 min)
+> * **Parameter estimation** (75 min)
+>> * Maximum likelihood estimation and profile likelihoods (Clemens Kreutz or Jens Timmer, 30 min)
+>> * Maximum a posteriori estimation and Markov chain Monte Carlo sampling (Jan Hasenauer, 30 min)
+>> * Standardization using Parameter Estimation table (PEtab) format (Daniel Weindl, 15 min)
+> * _Break (30 min)_
+> * **Model selection** (45 min)
+>> * Model selection criteria and algorithms (Jens Timmer, Clemens Kreutz or Jan Hasenauer, 30 min)
+>> * Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
+> * **Toolboxes** (50 min)
+>> * Data2Dynamics (Clemens Kreutz, 15 min)
+>> * Dmod (tba, 15 min)
+>> * Copasi (Frank Bergmann, 15 min)
+>> * AMICI/pyPESTO (Daniel Weindl, 15 min)
+> * _Break_ (30 min)
+> * **FAQ and closing remarks** (all, 90 min)
 
 ### Lecturers
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
