@@ -135,11 +135,11 @@ The workshop is intended for persons interested in parameter estimation and mode
 
 ## Lecturers
 * [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
-* [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
-* [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg, Germany
-* [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn, Germany
-* [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg, Germany
-* [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich - German Research Center for Environmental Health, Germany
+* [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn
+* [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg
+* [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn
+* [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg
+* [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich
 
 ## Location
 Humboldt-Universität zu Berlin <br/>
