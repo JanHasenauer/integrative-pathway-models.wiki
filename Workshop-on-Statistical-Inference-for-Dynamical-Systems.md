@@ -142,17 +142,13 @@ The workshop is intended for persons interested in parameter estimation and mode
 * [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich - German Research Center for Environmental Health, Germany
 
 ### Location
-
-Humboldt-Universität zu Berlin
-
-Invalidenstraße 20
-
-10115 Berlin
-
+Humboldt-Universität zu Berlin <br/>
+Invalidenstraße 20 <br/>
+10115 Berlin <br/>
 Room: Mittelbau, kleiner Seminarraum
 
 ### Time
-Friday, October 7, 2022
+Friday, October 7, 2022 <br/>
 2 - 5:30 pm
 
 ### Registration
