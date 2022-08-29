@@ -20,36 +20,44 @@ The workshop is intended for persons interested in parameter estimation and mode
 						<strong> 14.00 - 14.15 </strong>
 					</td>
 					<td>
-						<strong> Welcome and brief introduction </strong> (Jan Hasenauer)
+						<strong> Welcome and brief introduction </strong> (Jan Hasenauer, 15 min)
 					</td>
 				</tr>
 				<tr>
 					<td>
-						14.15 - 14.45
+						14.15 - 15.30
 					</td>
 					<td>
-						<strong> Maximum likelihood estimation and profile likelihoods </strong> (Jens Timmer)
-					</td>
-				</tr>
-				<tr>
-					<td>
-						14.45 - 15.15
-					</td>
-					<td>
-						<strong> Maximum a posteriori estimation and Markov chain Monte Carlo sampling </strong> (Jan Hasenauer)
+						<strong> Parameter estimation </strong>
 					</td>
 				</tr>
 				<tr>
 					<td>
-						15.15 - 15.30
+						
 					</td>
 					<td>
-						<strong> Standardization using Parameter Estimation table (PEtab) format </strong> (Daniel Weindl)
+						<strong> Maximum likelihood estimation and profile likelihoods </strong> (Jens Timmer, 30 min)
 					</td>
 				</tr>
 				<tr>
 					<td>
-						<strong> 15.30 - 16.00 </strong>
+						
+					</td>
+					<td>
+						<strong> Maximum a posteriori estimation and Markov chain Monte Carlo sampling </strong> (Jan Hasenauer, 30 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						
+					</td>
+					<td>
+						<strong> Standardization using Parameter Estimation table (PEtab) format </strong> (Daniel Weindl, 15 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						15.30 - 16.00
 					</td>
 					<td>
 						Break
@@ -57,18 +65,26 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.00 - 16.30 </strong>
+						<strong> 16.00 - 16.45 </strong>
 					</td>
 					<td>
-						<strong> Model selection criteria and algorithms </strong> (Clemens Kreutz)
+						<strong> Model selection </strong>
 					</td>
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.30 - 16.45 </strong>
+						
 					</td>
 					<td>
-						<strong> Standardization of model selection using PEtab-select format </strong> (Dilan Pathirana)
+						Model selection criteria and algorithms (Clemens Kreutz, 30 min)
+					</td>
+				</tr>
+				<tr>
+					<td>
+						
+					</td>
+					<td>
+						Standardization of model selection using PEtab-select format (Dilan Pathirana, 15 min)
 					</td>
 				</tr>
 			</tbody>
