@@ -10,6 +10,38 @@ In this workshop, the state-of-the-art in the field of model selection and param
 The workshop is intended for persons interested in parameter estimation and models selection. It will feature introductory level presentations by experts in the field of systems and computational biology. Furthermore, it will provide time and space to work on statistical inference problems together with tool developers.
 
 ### Preliminary schedule
+<!DOCTYPE html>
+<html>
+	<head>
+		<title> Fresh Fruits </title>
+	</head>
+	<body>
+		<table >
+			<colgroup>
+				<col style="width: 300px" />
+				<col style="width: 160px" />
+			</colgroup>
+			<thead>
+				<tr>
+					<th colspan="2">
+						<em> Fresh fruit </em>
+					</th>
+				</tr>
+			</thead>
+			<tbody>
+				<tr>
+					<td>
+						<div> It has long been known that a diet that includes at least a few servings of fresh fruit every day will help keep healty, fit and trim. </div>
+					</td>
+					<td>
+						<img src="Fruits.jpg" width="160" height="100" />
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</body>
+</html>
+
 > * **Welcome and brief introduction** (Jan Hasenauer, 15 min)
 > * **Parameter estimation** (75 min)
 >> * Maximum likelihood estimation and profile likelihoods (Clemens Kreutz or Jens Timmer, 30 min)
