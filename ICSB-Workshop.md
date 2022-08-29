@@ -33,7 +33,6 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						1
 					</td>
 					<td>
 						<strong> Maximum likelihood estimation and profile likelihoods </strong> (Jens Timmer, 30 min)
