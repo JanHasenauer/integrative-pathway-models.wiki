@@ -24,7 +24,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 14.15 - 15.30 </strong>
+						<strong> 14.15 - 15.15 </strong>
 					</td>
 					<td>
 						<strong> Parameter estimation </strong>
@@ -46,14 +46,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-					</td>
-					<td>
-						Standardization using Parameter Estimation table (PEtab) format (Daniel Weindl, 15 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-						<em> 15.30 - 16.00 </em>
+						<em> 15.15 - 15.30 </em>
 					</td>
 					<td>
 						<em> Break </em>
@@ -61,10 +54,10 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.00 - 16.40 </strong>
+						<strong> 15.30 - 16.30 </strong>
 					</td>
 					<td>
-						<strong> Model selection </strong>
+						<strong> Model selection and standardisation</strong>
 					</td>
 				</tr>
 				<tr>
@@ -78,12 +71,20 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Standardization of model selection using PEtab-select format (Dilan Pathirana, 10 min)
+						Standardisation for parameter estimation (Daniel Weindl, 15 min) and model selection (Dilan Pathirana, 15 min)
 					</td>
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.40 - 17.20 </strong>
+						<em> 16.30 - 16.45 </em>
+					</td>
+					<td>
+						<em> Break </em>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<strong> 16.45 - 17.25 </strong>
 					</td>
 					<td>
 						<strong> Software tools </strong>
@@ -119,10 +120,10 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 17.20 - 17.30 </strong>
+						<strong> 17.25 - 17.30 </strong>
 					</td>
 					<td>
-						<strong> Closing remarks </strong> (all, 10 min)
+						<strong> Closing remarks </strong> (all, 5 min)
 					</td>
 				</tr>
 			</tbody>
