@@ -135,17 +135,17 @@ The workshop is intended for persons interested in parameter estimation and mode
 
 ## Lecturers
 * [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
+* [Fabian Fröhlich](https://saezlab.org/person/fabian-frohlich/), Institute of Computational Biomedicine, Heidelberg University
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn
 * [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg
 * [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn
-* [Jens Timmer](https://jeti.uni-freiburg.de/), Institute of Physics, University of Freiburg
 * [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich
 
 ## Location
 Humboldt-Universität zu Berlin <br/>
-Invalidenstraße 20 <br/>
+Invalidenstraße 42 <br/>
 10115 Berlin <br/>
-Room: Mittelbau, kleiner Seminarraum
+Room 312
 
 ## Time
 Friday, October 7, 2022 <br/>
