@@ -33,14 +33,14 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Maximum likelihood estimation and profile likelihoods (Jens Timmer, 30 min)
+						Maximum likelihood estimation and profile likelihoods (Jan Hasenauer, 30 min)
 					</td>
 				</tr>
 				<tr>
 					<td>
 					</td>
 					<td>
-						Maximum a posteriori estimation and sampling (Jan Hasenauer, 30 min)
+						Maximum a posteriori estimation and sampling (Fabian Fröhlich, 30 min)
 					</td>
 				</tr>
 				<tr>
