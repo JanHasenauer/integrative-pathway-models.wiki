@@ -107,7 +107,7 @@ The workshop is intended for persons interested in parameter estimation and mode
 					<td>
 					</td>
 					<td>
-						Dmod (tba, 10 min)
+						Dmod (Severin Bang, 10 min)
 					</td>
 				</tr>
 				<tr>
@@ -134,7 +134,8 @@ The workshop is intended for persons interested in parameter estimation and mode
 [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) (jan.hasenauer@uni-bonn.de) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html) (daniel.weindl@helmholtz-muenchen.de)
 
 ## Lecturers
-* [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg, Germany
+* [Severin Bang](https://www.sysbio.uni-freiburg.de/sbang/), Institute of Physics, University of Freiburg
+* [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg
 * [Fabian Fröhlich](https://saezlab.org/person/fabian-frohlich/), Institute of Computational Biomedicine, Heidelberg University
 * [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn
 * [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg
