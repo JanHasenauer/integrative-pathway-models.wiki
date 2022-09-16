@@ -156,5 +156,7 @@ Friday, October 7, 2022 <br/>
 
 [Registration link](https://docs.google.com/forms/d/e/1FAIpQLSehQKfzDpOq_pvCgroSInoDOha60b-_xAY-6FMWCXiM4XM43Q/viewform?usp=sf_link)
 
+Remark: As this is a satellite event to the ICSB 2022, we can only accept participants who registered for this conference.
+
 ## Requirements
 Background in mathematical modelling of biological processes.
