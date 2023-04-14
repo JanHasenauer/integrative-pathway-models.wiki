@@ -17,7 +17,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 
 ## Preliminary schedule
 
-<strong> Thursday, April 21 </strong>
+<strong> Thursday, April 20 </strong>
 
 <!DOCTYPE html>
 <html>
@@ -62,6 +62,50 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 					</td>
 					<td>
 						<strong> Hacking </strong>
+					</td>
+				</tr>
+			</tbody>
+		</table>
+	</body>
+</html>
+
+<strong> Friday, April 21 </strong>
+
+<!DOCTYPE html>
+<html>
+	<body>
+		<table >
+			<tbody>
+				<tr>
+					<td>
+						<strong> 9.00 - 10.30 </strong>
+					</td>
+					<td>
+						<strong> Hacking </strong>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<em> 10.30 - 11.00 </em>
+					</td>
+					<td>
+						<em> Break </em>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<strong> 11.00 - 12.00 </strong>
+					</td>
+					<td>
+						<strong> Hacking </strong>
+					</td>
+				</tr>
+				<tr>
+					<td>
+						<strong> 12.00 - 12.30 </strong>
+					</td>
+					<td>
+						<strong> Presentation of results and concluding remarks </strong>
 					</td>
 				</tr>
 			</tbody>
