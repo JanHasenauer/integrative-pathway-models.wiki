@@ -119,7 +119,8 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 ## Location
 Alte Sternwarte in Bonn <br/>
 Poppelsdorfer Allee 47 <br/>
-53113 Bonn
+53113 Bonn <br/>
+Rooms "Kassiopeia" (EG) and "Lyra" (1. OG)
 
 ## Registration
 
