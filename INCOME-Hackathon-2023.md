@@ -1,13 +1,24 @@
 
 Mathematical models are essential tools in systems biology and systems medicine. They contribute to an understanding of structure and dynamics of cellular and tissue dynamics far beyond their isolated parts, as well as to the prevention, diagnosis and therapy of diseases. Yet, model topology as well as model parameters are often unknown and need to be inferred from experimental data.
 
-Over the last years, there was substantial progress in the development of standardized model selection and parameter estimation pipelines. Furthermore, optimization and sampling methods have been improved, and novel concepts introduced (e.g., at the interface of mechanistic modelling and machine learning).
+Over the last years, there was substantial progress in the development of standardized model selection and parameter estimation pipelines. Furthermore, optimization and sampling methods have been improved, and novel concepts introduced (e.g., at the interface of mechanistic modelling and machine learning). As part of the Bonn Conference on Mathematical Life Sciences, the state-of-the-art in the field will be discussed. 
 
-In this workshop, the state-of-the-art in the field of model selection and parameter estimation will be introduced. This will include basics and advanced methods for statistical inference as well as problem standardization such as PEtab. Furthermore, software tools for different programming languages will be presented, along with materials and examples to get started.
+The conference is complemented by a 2-day hackathon. The hackathon will provide participants with time and space to work on tool-based integration of models. Complimentary, help with the implementation of community standards will be provided. The hackathon is intended to be a space to technically improve both models and tools. The aim is to work jointly on open problems related to integrative pathway modelling in systems biology and systems medicine. To achieve this, we will address the following topics at the hackathon:
 
-The workshop is intended for persons interested in parameter estimation and models selection. It will feature introductory level presentations by experts in the field of systems and computational biology. Furthermore, it will provide time and space to work on statistical inference problems together with tool developers.
+Topic 1: Extension and refinement of the PEtab standard and supporting tool
+
+This will include the extension of PEtab standard towards model selection and complex time series. Furthermore, we will speak about further annotation possibilities, e.g. for the integration of PEtab in clinical workflows. 
+
+Topic 2: Extension of model and data repository
+
+To improve the reuse of models and datasets, we want to extend our benchmark model repository. The benchmark collection was published in 2018 and collects 20 benchmark models. Additional published models should be included. For this the SBML files and the data have to be parsed into a specific format.
+
+Beyond these predefined topics, there is the room for more. This will also include the support of new users and tool developers in applying the methods and using community standards.
 
 ## Preliminary schedule
+
+<strong> Thursday, April 21 </strong>
+
 <!DOCTYPE html>
 <html>
 	<body>
@@ -23,29 +34,23 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 14.15 - 15.15 </strong>
+						<strong> 14.15 - 14.30 </strong>
 					</td>
 					<td>
-						<strong> Parameter estimation </strong>
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Maximum likelihood estimation and profile likelihoods (Fabian Fröhlich, 30 min)
+						<strong> Presentation of topics </strong>
 					</td>
 				</tr>
 				<tr>
 					<td>
+						<strong> 14.30 - 15.30 </strong>
 					</td>
 					<td>
-						Maximum a posteriori estimation and sampling (Jan Hasenauer, 30 min)
+						<strong> Hacking </strong>
 					</td>
 				</tr>
 				<tr>
 					<td>
-						<em> 15.15 - 15.30 </em>
+						<em> 15.30 - 16.00 </em>
 					</td>
 					<td>
 						<em> Break </em>
@@ -53,76 +58,10 @@ The workshop is intended for persons interested in parameter estimation and mode
 				</tr>
 				<tr>
 					<td>
-						<strong> 15.30 - 16.30 </strong>
+						<strong> 16.00 - 18.00 </strong>
 					</td>
 					<td>
-						<strong> Model selection and standardisation</strong>
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Model selection criteria and algorithms (Clemens Kreutz, 30 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Standardisation for parameter estimation (Daniel Weindl, 15 min) <br/> and model selection (Dilan Pathirana, 15 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-						<em> 16.30 - 16.45 </em>
-					</td>
-					<td>
-						<em> Break </em>
-					</td>
-				</tr>
-				<tr>
-					<td>
-						<strong> 16.45 - 17.25 </strong>
-					</td>
-					<td>
-						<strong> Software tools </strong>
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Copasi (Frank Bergmann, 10 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Data2Dynamics (Clemens Kreutz, 10 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						Dmod (Severin Bang, 10 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-					</td>
-					<td>
-						AMICI/pyPESTO (Daniel Weindl, 10 min)
-					</td>
-				</tr>
-				<tr>
-					<td>
-						<strong> 17.25 - 17.30 </strong>
-					</td>
-					<td>
-						<strong> Closing remarks </strong> (all, 5 min)
+						<strong> Hacking </strong>
 					</td>
 				</tr>
 			</tbody>
@@ -131,26 +70,12 @@ The workshop is intended for persons interested in parameter estimation and mode
 </html>
 
 ## Organizers
-[Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) (jan.hasenauer@uni-bonn.de) and [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html) (daniel.weindl@helmholtz-muenchen.de)
-
-## Lecturers
-* [Severin Bang](https://www.sysbio.uni-freiburg.de/sbang/), Institute of Physics, University of Freiburg
-* [Frank Bergmann](https://www.cos.uni-heidelberg.de/de/node/698), Department of Modeling of Biological Processes, University of Heidelberg
-* [Fabian Fröhlich](https://saezlab.org/person/fabian-frohlich/), Institute of Computational Biomedicine, Heidelberg University
-* [Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en), Life and Medical Sciences (LIMES) Institute, University of Bonn
-* [Clemens Kreutz](https://www.uniklinik-freiburg.de/imbi-en/employees.html?imbiuser=ckreutz), Institute of Medical Biometry and Statistics, Albert-Ludwigs-Universität Freiburg
-* [Dilan Pathirana](https://www.mathematics-and-life-sciences.uni-bonn.de/en/group-members/dilan-pathirana), Life and Medical Sciences (LIMES) Institute, University of Bonn
-* [Daniel Weindl](https://www.helmholtz-munich.de/icb/institute/staff/staff/ma/5122/Dr.-Weindl/index.html), Institute for Computational Biology, Helmholtz Center Munich
+[Jan Hasenauer](https://www.mathematics-and-life-sciences.uni-bonn.de/en) (jan.hasenauer@uni-bonn.de)
 
 ## Location
-Humboldt-Universität zu Berlin <br/>
-Invalidenstraße 42 <br/>
-10115 Berlin <br/>
-Room 312
-
-## Time
-Friday, October 7, 2022 <br/>
-2 - 5:30 pm
+Alte Sternwarte in Bonn <br/>
+Poppelsdorfer Allee 47 <br/>
+53113 Bonn
 
 ## Registration
 
@@ -159,4 +84,5 @@ Friday, October 7, 2022 <br/>
 Remark: As this is a satellite event to the ICSB 2022, we can only accept participants who registered for this conference.
 
 ## Requirements
-Background in mathematical modelling of biological processes.
+
+The topics covered by the hackathon are broad and allow for the contribution of persons with different backgrounds. Ideally, participants have programming experience (MATLAB, Python, R, etc.) or experience with mechanistic modeling. Furthermore, we invite users of the different software tools for the testing of the functionalities, the contribution of models to the model and data repository, and development of the comprehensive model of the cellular processes.
