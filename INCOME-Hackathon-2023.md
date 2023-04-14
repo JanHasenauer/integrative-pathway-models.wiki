@@ -1,7 +1,7 @@
 
 Mathematical models are essential tools in systems biology and systems medicine. They contribute to an understanding of structure and dynamics of cellular and tissue dynamics far beyond their isolated parts, as well as to the prevention, diagnosis and therapy of diseases. Yet, model topology as well as model parameters are often unknown and need to be inferred from experimental data.
 
-Over the last years, there was substantial progress in the development of standardized model selection and parameter estimation pipelines. Furthermore, optimization and sampling methods have been improved, and novel concepts introduced (e.g., at the interface of mechanistic modelling and machine learning). As part of the Bonn Conference on Mathematical Life Sciences, the state-of-the-art in the field will be discussed. 
+Over the last years, there was substantial progress in the development of standardized model selection and parameter estimation pipelines. Furthermore, optimization and sampling methods have been improved, and novel concepts introduced (e.g., at the interface of mechanistic modelling and machine learning). As part of the [Bonn Conference on Mathematical Life Sciences](https://www.uni-bonn.de/en/research-and-teaching/research-profile/excellence-strategy/conference-mathematical-life-sciences), the state-of-the-art in the field will be discussed. 
 
 The conference is complemented by a 2-day hackathon. The hackathon will provide participants with time and space to work on tool-based integration of models. Complimentary, help with the implementation of community standards will be provided. The hackathon is intended to be a space to technically improve both models and tools. The aim is to work jointly on open problems related to integrative pathway modelling in systems biology and systems medicine. To achieve this, we will address the following topics at the hackathon:
 
@@ -123,9 +123,9 @@ Poppelsdorfer Allee 47 <br/>
 
 ## Registration
 
-[Registration link](https://docs.google.com/forms/d/e/1FAIpQLSehQKfzDpOq_pvCgroSInoDOha60b-_xAY-6FMWCXiM4XM43Q/viewform?usp=sf_link)
+[Registration link](https://forms.gle/VvoLQrLmgDLprRaGA)
 
-Remark: As this is a satellite event to the ICSB 2022, we can only accept participants who registered for this conference.
+Remark: As this is a satellite event to the Bonn Conference for Mathematical Life Sciences 2023.
 
 ## Requirements
 
