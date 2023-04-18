@@ -26,7 +26,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 			<tbody>
 				<tr>
 					<td>
-						<strong> 14.00 - 14.15 </strong>
+						<strong> 15.00 - 14.15 </strong>
 					</td>
 					<td>
 						<strong> Welcome and brief introduction </strong> (Jan Hasenauer, 15 min)
@@ -34,7 +34,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 				</tr>
 				<tr>
 					<td>
-						<strong> 14.15 - 14.30 </strong>
+						<strong> 15.15 - 15.30 </strong>
 					</td>
 					<td>
 						<strong> Presentation of topics </strong>
@@ -42,7 +42,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 				</tr>
 				<tr>
 					<td>
-						<strong> 14.30 - 15.30 </strong>
+						<strong> 15.30 - 16.30 </strong>
 					</td>
 					<td>
 						<strong> Hacking </strong>
@@ -50,7 +50,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 				</tr>
 				<tr>
 					<td>
-						<em> 15.30 - 16.00 </em>
+						<em> 16.30 - 17.00 </em>
 					</td>
 					<td>
 						<em> Break </em>
@@ -58,7 +58,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 				</tr>
 				<tr>
 					<td>
-						<strong> 16.00 - 18.00 </strong>
+						<strong> 17.00 - 18.30 </strong>
 					</td>
 					<td>
 						<strong> Hacking </strong>
