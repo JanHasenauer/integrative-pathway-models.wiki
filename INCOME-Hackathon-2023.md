@@ -26,7 +26,7 @@ Beyond these predefined topics, there is the room for more. This will also inclu
 			<tbody>
 				<tr>
 					<td>
-						<strong> 15.00 - 14.15 </strong>
+						<strong> 15.00 - 15.15 </strong>
 					</td>
 					<td>
 						<strong> Welcome and brief introduction </strong> (Jan Hasenauer, 15 min)
